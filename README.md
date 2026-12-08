@@ -17,5 +17,5 @@
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=1197191624&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=390708&bar_color_cover=false">
   </a>
   <br>
-  <img src="https://c.tenor.com/NzQHKJVzXzIAAAAC/tenor.gif" width="380" alt="Description" align="left">
+  <img src="https://c.tenor.com/NzQHKJVzXzIAAAAC/tenor.gif" width="370" alt="Description" align="left">
 </p>
