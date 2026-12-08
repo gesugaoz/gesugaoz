@@ -1,6 +1,6 @@
 
 <img src="https://file.garden/Z7-3jqElunno9Cjt/github/__amagi_rinne_ensemble_stars_drawn_by_jangchajsam__062337889a84e8eeecf30b910c4b96f2.png" height="715" alt="Description" align="right">
-<img src="https://static.wikia.nocookie.net/ensemble-stars/images/a/aa/Rinne_Amagi_Favorite_8_Title.png/revision/latest?cb=20250719001442" width="220" height="65" alt="Description" align="left"> ‎ ‎
+<img src="https://static.wikia.nocookie.net/ensemble-stars/images/a/aa/Rinne_Amagi_Favorite_8_Title.png/revision/latest?cb=20250719001442" width="200" alt="Description" align="left"> ‎ ‎
 
 ㅤ[strawpage](https://avulsion.straw.page/) $${\color{#de2849}⟡}$$    [atabook](https://dogboy.atabook.org/) $${\color{#de2849}⟡}$$    [prns.cc](https://prns.cc/icagx)ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ   
    ㅤㅤㅤㅤㅤㅤㅤㅤ
