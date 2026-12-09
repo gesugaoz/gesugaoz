@@ -17,3 +17,7 @@
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=1197191624&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=390708&bar_color_cover=false">
   </a>
 </p>
+
+| $${\color{#a88288}no dni i block freely| 
+| :---         |
+| idgaf about proshippers or darkshippers im too old for that i only care about actual predators #thanks.|
