@@ -18,6 +18,6 @@
   </a>
 </p>
 
-| $${\color{#a88288}no dni i block freely| 
+| no dni i block freely| 
 | :---         |
 | idgaf about proshippers or darkshippers im too old for that i only care about actual predators.|
